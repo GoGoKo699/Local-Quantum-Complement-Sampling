@@ -13,6 +13,8 @@ This route connects that result to states, measurements, and semidefinite optimi
 
 The map is organized around the scientific dependencies, rather than the textbook's chapter order. The bridge and science pages can be read alongside a milestone whenever its concepts become useful.
 
+For the persistent-phase extension, use [M04](MILESTONES.md#m04--measuring-a-prefix-produces-a-classicalquantum-input) to identify the recovered input, [M20](MILESTONES.md#m20--a-small-diffuser-is-optimal-for-larger-retained-blocks) to apply the suffix diffuser, and [M29](MILESTONES.md#m29--check-which-conclusions-transfer-and-which-do-not) to compare support guarantees and storage. The [local protocol](../science/persistent-phases.md) gives a short recovery example and links to the complete joint proof.
+
 ## Keep the comparison explicit
 
 The input is a positive-amplitude subset sample with a fixed measured-prefix interface. The retained-qubit count is an input-access restriction, not an unrestricted quantum-memory bound. All measurement outcomes return a candidate string. The principal performance guarantee is an ensemble average.
