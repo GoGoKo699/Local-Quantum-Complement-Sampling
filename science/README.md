@@ -30,7 +30,7 @@ For repeated samples with a common hidden phase table, read [local decoding afte
 | Direct one-qubit source | One uniform sample and one private partner-membership evaluation | Source implementation, Proposition 1 |
 | Keyed-family computational separation | Classical strong-PRP security with forward and inverse access | Source implementation, Propositions 2–3 |
 | Optimal residual-coherence score | Known qubit dephasing parameter and the same hybrid interface | Robustness theorem and its finite-size payoff shift |
-| Decoder composition with phase recovery | Known refresh blocks and a recovered positive hybrid specimen | [Local protocol](persistent-phases.md) and the [joint proof](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/769caa685f767fc5ad9b4b00c7977584844e8995/science/prefix-measurement.md) |
+| Decoder composition with phase recovery | Known refresh blocks and a recovered positive hybrid specimen | [Local protocol](persistent-phases.md) and the [joint proof](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/dada99e5e2e5d1c83ffc014119b881950a207f05/science/prefix-measurement.md) |
 
 The [related-work account](../references/related-work.md) identifies the inherited global diffuser, sample lower bounds, BV benchmark, and measurement-optimization methods. The [verification suite](../verification/README.md) provides finite, independently constructed numerical checks. The analytical arguments are the general proofs.
 
