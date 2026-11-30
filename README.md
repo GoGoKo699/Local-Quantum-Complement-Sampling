@@ -42,6 +42,10 @@ V_{N,\eta}^{\star}
 
 Every fixed $`\eta>0`$ preserves a constant limiting success bias. The [robustness analysis](science/robustness.md) also computes the distinct performance of an unchanged ideal measurement.
 
+## Sister project
+
+[Quantum-Complement-Phase-Persistence](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence) studies supplied copies with hidden phases that persist across source calls. The joint [local decoding protocol](science/persistent-phases.md) recovers the positive-amplitude hybrid input after the prefix has already been measured. For uniformly random balanced supports, two retained input qubits per specimen and one frozen sign table, success $`2/3`$ takes $`\Theta(\sqrt N)`$ copies with collective processing and $`\Theta(\sqrt{N\log N})`$ if each specimen is measured on arrival. The [joint proof and finite checks](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/769caa685f767fc5ad9b4b00c7977584844e8995/science/prefix-measurement.md) also give the copy law for finite phase blocks and the extra cost of a worst-case support guarantee.
+
 ## Read the science
 
 | Question | Authoritative account |
@@ -51,6 +55,7 @@ Every fixed $`\eta>0`$ preserves a constant limiting success bias. The [robustne
 | What is the optimum, and why can no allowed receiver do better? | [Exact access frontier](science/access-frontier.md) |
 | How are the source and measurement physically implemented? | [Source access and implementation](science/source-and-implementation.md) |
 | How much residual coherence is useful? | [Dephasing and optimal retuning](science/robustness.md) |
+| What does the decoder receive after recovering hidden persistent phases? | [Local decoding after phase recovery](science/persistent-phases.md) |
 | What does the result say about quantum resources? | [Physical interpretation and boundaries](science/interpretation.md) |
 | Which ingredients are established in earlier work? | [Related work](references/related-work.md) and [bibliography](references/references.bib) |
 
@@ -77,7 +82,7 @@ The suite exhausts all balanced subsets through $`n=4`$, checks both ensemble pa
 
 ## Scope that matters
 
-- Success is averaged over the stated ensemble. The local decoder can fail on a particular fixed set.
+- The one-copy success optimum is averaged over the stated ensemble. The local decoder can fail on a particular fixed set.
 - The access interface fixes which input qubits are measured and their measurement basis before receiver processing. It does not model unrestricted streaming quantum memory.
 - Classical competitors receive ordinary samples, equivalently the fully dephased source. Arbitrary classical encodings of the source's private membership information are a different interface.
 - Uniform balanced subsets and Bernstein–Vazirani subsets share the one-copy frontier, but their classical multi-copy sample complexities differ: $`\Omega(N)`$ versus $`\Theta(n)`$.

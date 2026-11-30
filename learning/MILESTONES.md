@@ -47,7 +47,7 @@ Dependencies name earlier milestones. Textbook pointers identify the relevant se
 - **Understanding target:** Read the tensor decomposition $`x=(z,a)`$ and the fiber $`S_z`$. Explain why prefix $`z`$ occurs with probability $`\lvert S_z\rvert/K`$ and leaves the normalized subset state on that fiber. Distinguish retaining a classical measurement record from discarding a register.
 - **Dependencies and story role:** Uses M02–M03. Assembles individual states into the hybrid input delivered to the receiver.
 - **Conceptual connection:** Tensor products, conditional states, and classical records jointly determine what information survives a compulsory measurement.
-- **Sources:** Watrous [§1.1.1, tensor products, pp. 6–7][w-tensor], [§2.1, registers and states][w-registers], and [§2.1.3, reductions and purifications][w-reductions]; [model: a fixed retained subsystem](../science/model.md#a-fixed-retained-subsystem).
+- **Sources:** Watrous [§1.1.1, tensor products, pp. 6–7][w-tensor], [§2.1, registers and states][w-registers], and [§2.1.3, reductions and purifications][w-reductions]; [model: a fixed retained subsystem](../science/model.md#a-fixed-retained-subsystem) and [recovery of the same hybrid input from persistent phases](../science/persistent-phases.md#the-state-that-enters-the-local-decoder).
 
 ### M05 — A channel fixes which coherence survives
 
@@ -177,7 +177,7 @@ Dependencies name earlier milestones. Textbook pointers identify the relevant se
 - **Understanding target:** Connect the complete measurement induced by $`U_D=2\lvert s_D\rangle\langle s_D\rvert-I_D`$ to local cost $`2-D`$. Understand the matching dual operator and its two-dimensional slack check. Relate fiber occupancy $`t`$ to conditional success $`4t(D-t)/D^2`$ without assuming every fiber is balanced.
 - **Dependencies and story role:** Uses M11–M12 and M17. Extends the mechanism and converse from one qubit to the entire larger-block regime.
 - **Conceptual connection:** An inherited algorithm applied to an unknown fiber becomes an exact resource theorem only after its ensemble optimality is proved.
-- **Sources:** Watrous [§1.1.2][w-operators] and [§1.2.3][w-sdp]; [frontier: two or more retained qubits](../science/access-frontier.md#two-or-more-retained-qubits) and [fiber success](../science/interpretation.md#why-a-small-diffuser-is-optimal-for-larger-retained-blocks).
+- **Sources:** Watrous [§1.1.2][w-operators] and [§1.2.3][w-sdp]; [frontier: two or more retained qubits](../science/access-frontier.md#two-or-more-retained-qubits), [fiber success](../science/interpretation.md#why-a-small-diffuser-is-optimal-for-larger-retained-blocks), and [decoding a recovered suffix](../science/persistent-phases.md#what-the-local-decoder-contributes).
 
 ### M21 — Assemble the frontier and its endpoints
 
@@ -249,7 +249,7 @@ Dependencies name earlier milestones. Textbook pointers identify the relevant se
 - **Understanding target:** Reconcile the shared one-copy frontier with ordinary-sample complexities $`\Omega(N)`$ for random balanced sets and $`\Theta(n)`$ for BV sets. Use explicit fixed-set failures to separate average from worst-case performance. Explain what finite enumeration and certificate checks corroborate, and why they do not replace the analytical proof or validate a cryptographic assumption.
 - **Dependencies and story role:** Uses M09, M14, M16, M21, and M24–M28. Integrates the proof and implementations with their exact transfer limits.
 - **Conceptual connection:** Equality of a specified decision functional is narrower than equality of learning problems, source families, or physical access models.
-- **Sources:** Watrous [§3.1.2, ensemble objectives][w-ensemble]; [interpretation: average-case failures](../science/interpretation.md#average-case-performance-is-essential), [two ensembles](../science/interpretation.md#two-useful-ensembles-with-different-multi-copy-consequences), and [verification scope](../verification/README.md).
+- **Sources:** Watrous [§3.1.2, ensemble objectives][w-ensemble]; [interpretation: average-case failures](../science/interpretation.md#average-case-performance-is-essential), [two ensembles](../science/interpretation.md#two-useful-ensembles-with-different-multi-copy-consequences), [verification scope](../verification/README.md), and [per-specimen access and storage across arrivals](../science/persistent-phases.md#access-per-specimen-and-memory-across-arrivals).
 
 ### M30 — The complete scientific meaning of the access frontier
 

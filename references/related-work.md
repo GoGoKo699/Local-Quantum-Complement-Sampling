@@ -184,6 +184,12 @@ optimum over all local quantum instruments concern the uniform balanced-set
 ensemble. The source keeps its membership information private; its sampler,
 inverse computation, and verification costs are part of the resource model.
 
+## Persistent phases and memory across arrivals
+
+[Quantum-Complement-Phase-Persistence](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence) derives the supplied-copy order for a source whose unknown root phases persist for known blocks. Its original upper bound uses an inherited [Quantum-Coherent-Collisions](https://github.com/GoGoKo699/Quantum-Coherent-Collisions) instrument that accepts fully coherent specimens and raises their amplitudes to a fixed power. This project's original one-copy result begins with the positive-amplitude state after the prefix measurement. The [joint proof](https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/769caa685f767fc5ad9b4b00c7977584844e8995/science/prefix-measurement.md) composes the two by applying an occupation instrument to grouped suffixes. The herald probability survives the compulsory prefix readout and the successful output has exactly the prefix weights and conditional states required by the local optimum. The new copy bounds quantify the cost of a worst-case support and of measuring each suffix on arrival.
+
+Chen, Cotler, Huang, and Li, [*Exponential separations between learning with and without quantum memory*](https://arxiv.org/abs/2111.05881), formulate adaptive single-copy protocols as measurement trees in Definition 5.1 and study bounded coherent memory in Definition 6.1. Their targets include shadow tomography and purity testing. The [local-copy comparison](../science/persistent-phases.md#access-per-specimen-and-memory-across-arrivals) concerns one complement label under a measured-prefix interface and frozen signs. Its exact $`2/3`$ threshold uses a task-specific bound on the posterior after two visits to a prefix and an attaining two-stage protocol.
+
 ## Scope of the resulting theorem
 
 The uniform balanced and BV ensembles have identical one-copy payoff

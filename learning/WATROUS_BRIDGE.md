@@ -16,6 +16,7 @@ Page numbers below are the **printed page numbers** in the author's standard-lay
 | Outcomes and implementation | [§2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=43), “Measurements,” starts p. 100; Definition 2.34, p. 101; Theorem 2.42 and Corollary 2.43, p. 109; instruments, pp. 111–112 | Translate arbitrary decoders into POVMs and understand the role of a measurement ancilla. |
 | Optimal decisions from quantum data | [Chapter 3, §3.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=1), “Quantum state discrimination,” starts p. 124; focus on §3.1.2, pp. 132–136 | Use Hermitian payoff operators, the measurement SDP, and optimality certificates. |
 | Why a converse certificate proves optimality | [Chapter 1, §1.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf#page=53), “Semidefinite programming,” pp. 53–55 | Compare a feasible measurement with a feasible dual bound. The explicit matching certificates here can be checked directly by weak duality. |
+| Identical specimens in a prefix group | [Chapter 7, §7.1.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf#page=2), “The subspace of permutation-invariant vectors,” starts p. 391 | For the persistent-phase extension, represent specimens with the same measured prefix in a normalized symmetric basis. |
 
 For notation lookup only, Chapter 1 has vectors and tensor products in §1.1.1, pp. 1–7, and linear operators in §1.1.2, starting p. 8. Trace and the operator inner product appear on p. 15; Hermitian and positive-semidefinite operators on p. 17; density operators on p. 18. These are supporting pages within the same anchor, not additional prerequisites to finish before reading the project.
 
@@ -188,5 +189,7 @@ The retained-qubit count is not a count of all hardware qubits, a lower bound on
 The [30-milestone map](MILESTONES.md) places these connections in dependency order. M01–M14 build the background and the fixed-access resource contract. M15–M30 develop the project-specific calculation, optimality, source, comparisons, stability, and final interpretation.
 
 For a direct technical route, read [the model](../science/model.md), [the common payoff](../science/payoff-identity.md), and [the frontier](../science/access-frontier.md), followed by [source and implementation](../science/source-and-implementation.md) and [robustness](../science/robustness.md). The [verification page](../verification/README.md) explains what its finite checks establish; the general statements rest on the analytical proofs.
+
+In the [persistent-phase extension](../science/persistent-phases.md), use §§2.1–2.3 to identify what the prefix measurement and recovery instrument deliver. Use §7.1.1 to see why suffix registers with a common observed prefix are symmetric. The extra combinatorial step compares their normalized occupation coefficients with those of a fully coherent batch. Return to §3.1.2 for the decoder payoff after a successful recovery and include the recovery-failure outcome in the total success probability.
 
 [Learning overview](README.md) · [Science overview](../science/README.md) · [Related work](../references/related-work.md)
